@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+dist/
+build/
+*.egg-info/
+venv/
+.venv/
+
+# 模型 & 数据
+output/
+data/*.json
+*.bin
+*.pt
+*.safetensors
+!requirements.txt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+
+# Streamlit
+.streamlit/secrets.toml
